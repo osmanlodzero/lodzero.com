@@ -26,7 +26,7 @@
   // ---- View events. ----
   // Each publisher gets its own link, e.g. /sumo-deck/?for=oro. Events go straight to PostHog's capture endpoint:
   // no cookies, no third-party script, and the visitor id lives only for this page load. Empty key = no tracking.
-  var POSTHOG_KEY = "";
+  var POSTHOG_KEY = "phc_tzwXpAE24vuDCJYPsNhEhZwNrSxHCQAeadEyBTfPPiZq"; // Sumo Cars project (public key)
   var POSTHOG_HOST = "https://us.i.posthog.com";
 
   var params = new URLSearchParams(location.search);

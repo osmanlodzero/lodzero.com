@@ -80,7 +80,6 @@ p { margin: 0; }
 .gameplay h2 { margin-bottom: 36px; }
 .player { border-radius: 12px; overflow: hidden; background: #000; box-shadow: 0 30px 80px rgba(0,0,0,.5); }
 .player video { width: 100%; aspect-ratio: 1152 / 726; background: #000; }
-.caption { margin-top: 16px; color: var(--muted); font-size: 16px; }
 .print-poster, .print-only { display: none; }
 
 /* Full-bleed sections */
@@ -161,7 +160,7 @@ p { margin: 0; }
   body { background: var(--ink); print-color-adjust: exact; -webkit-print-color-adjust: exact; font-size: 20px; }
   main > section { height: 1080px; min-height: 0; page-break-after: always; break-after: page; overflow: hidden; }
   .gameplay, .apart, .team, .contact { padding: 72px 0; }
-  .actions, .footer, .caption { display: none; }
+  .actions, .footer { display: none; }
   .gameplay h2 { font-size: 96px; margin-bottom: 28px; }
   .player { width: fit-content; margin: 0 auto; }
   .player video { display: none; }
